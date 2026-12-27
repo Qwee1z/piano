@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_back">#17181c</color>
+    <color name="lacquer">#101114</color>
+    <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/lacquer</item>
+        <item name="android:colorPrimary">@color/lacquer</item>
+        <item name="android:colorAccent">#F2B14C</item>
+        <item name="android:statusBarColor">@color/lacquer</item>
+        <item name="android:navigationBarColor">@color/lacquer</item>
+    </style>
+</resources>
